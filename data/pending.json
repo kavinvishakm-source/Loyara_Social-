@@ -1,0 +1,59 @@
+{
+  "key": "20261206-morning",
+  "slot": "morning",
+  "pillar": "pain_point",
+  "blog": null,
+  "linkedin_due": true,
+  "linkedin_angle": {
+    "id": "li_problem",
+    "label": "Problem → solution",
+    "brief": "Name a costly problem business owners have (no consistent content, no enquiries from social, a website that doesn't convert, ads wasting money). Explain why it happens, how Loyara fixes it (from the fact sheet), and invite them to book a free consultation.",
+    "poster": "compare",
+    "link": "contact",
+    "type": "sales"
+  },
+  "linkedin_blog": null,
+  "post": {
+    "threads_text": "Can a stranger tell what you sell in three seconds?\n\nA boutique in T. Nagar posts random photos. Someone new lands on the page, can't tell what's special, and leaves.\n\nBecause a page that's clear gets enquiries. A page that's confusing gets scrolled past.\n\nOne plan, one look, reels that show the shop. That's what fixes it.\n\nWant that? Book a free consultation (link in the reply).",
+    "threads_reply": "Book a free consultation:",
+    "topic_tag": "Small Business",
+    "poster": {
+      "layout": "hook",
+      "eyebrow": "Instagram",
+      "headline": "3 seconds to say what you sell",
+      "subline": "",
+      "visual": "phone",
+      "items": [],
+      "icons": [],
+      "left_label": "",
+      "left_text": "",
+      "right_label": "",
+      "right_text": "",
+      "price": "",
+      "cta": "Book a free consultation"
+    },
+    "linkedin_text": "Reels for small business in Chennai: who actually has time to shoot them?\n\nMost owners I talk to know they should post reels. The problem is simple: you're running the shop, so the camera never comes out.\n\nSo what happens?\n→ You post when there's time\n→ The page goes quiet for weeks\n→ New customers check Instagram, see nothing, and go elsewhere\n\nThat's where we come in. At Loyara, we plan the month with you first. You approve a content calendar before anything is shot.\n\nThen we come to your business on a content day (up to 3 hours) and shoot the reels there. After that we handle captions, hashtags and scheduling.\n\nThe Starter package has 8 reels and 2 content days a month. If you need one more reel, an extra reel is ₹999.\n\nThis is for businesses in Chennai and across Tamil Nadu, because the shoots happen in person.\n\nIt starts with a free consultation. We learn your business, your audience and your goals, then recommend what fits.\n\nSo, what's stopping your reels right now: time, ideas or the camera?\n\n#SocialMediaMarketing #SmallBusiness #ChennaiBusiness",
+    "linkedin_comment": "Book a free consultation with us here:",
+    "linkedin_keyword": "reels for small business",
+    "linkedin_poster": {
+      "layout": "compare",
+      "eyebrow": "Reels",
+      "headline": "Reels without the shoot stress",
+      "subline": "",
+      "visual": "",
+      "items": [],
+      "icons": [],
+      "left_label": "Doing it alone",
+      "left_text": "Post when there's time",
+      "right_label": "With Loyara",
+      "right_text": "Approved plan, shot on content day",
+      "price": "",
+      "cta": "Book a free consultation"
+    }
+  },
+  "poster": "posters/20261206-morning.png",
+  "threads_link": "https://loyaraagency.com/contact/?utm_source=threads&utm_medium=social&utm_campaign=pain_point&utm_content=20261206-morning",
+  "linkedin_poster": "posters/20261206-morning-linkedin.png",
+  "linkedin_link": "https://loyaraagency.com/contact/?utm_source=linkedin&utm_medium=social&utm_campaign=li_problem&utm_content=20261206-morning",
+  "created_at": "2026-12-06T08:38:33.204151+05:30"
+}
