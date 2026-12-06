@@ -434,5 +434,24 @@
     "linkedin_blog_url": "https://loyaraagency.com/blog/boost-post-ads-manager/",
     "linkedin_hook": "Boost post or Ads Manager? A boost is not the cheap, light option most people think it is.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261206-morning",
+    "slot": "morning",
+    "pillar": "pain_point",
+    "text": "Can a stranger tell what you sell in three seconds?\n\nA boutique in T. Nagar posts random photos. Someone new lands on the page, can't tell what's special, and leaves.\n\nBecause a page that's clear gets enquiries. A page that's confusing gets scrolled past.\n\nOne plan, one look, reels that show the shop. That's what fixes it.\n\nWant that? Book a free consultation (link in the reply).",
+    "headline": "3 seconds to say what you sell",
+    "poster": "posters/20261206-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-06T08:39:17.935145+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "reels for small business",
+    "linkedin_urn": "urn:li:share:7535178530444279808",
+    "linkedin_angle": "li_problem",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Reels for small business in Chennai: who actually has time to shoot them?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
