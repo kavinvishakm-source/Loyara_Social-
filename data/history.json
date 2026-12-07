@@ -453,5 +453,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Reels for small business in Chennai: who actually has time to shoot them?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261207-morning",
+    "slot": "morning",
+    "pillar": "website",
+    "text": "Your contact page is where enquiries go to die.\n\nA visitor on a phone who has to guess what happens after they fill the form will just leave.\n\nFix it with three things:\n- one clear button\n- one line saying what happens next\n- a WhatsApp option next to the form\n\nWhich one is missing on your site right now?\n\nOr DM us \"SITE\" and we'll look at it with you.",
+    "headline": "Is your contact page losing enquiries?",
+    "poster": "posters/20261207-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-07T08:39:22.912013+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "reel hook ideas for business",
+    "linkedin_urn": "urn:li:ugcPost:7535540941793734656",
+    "linkedin_angle": "li_tip",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Reel hook ideas for business: the first 3 seconds decide if anyone watches the rest.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
