@@ -472,5 +472,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Reel hook ideas for business: the first 3 seconds decide if anyone watches the rest.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261208-morning",
+    "slot": "morning",
+    "pillar": "mistakes",
+    "text": "\"DM for price\" is quietly costing you customers.\n\nThink about a boutique in T. Nagar. Someone likes a saree on your page. They don't want to start a chat just to ask the cost. So they scroll on.\n\nPut a starting price or a range in the post. The people who message you are then ready to buy.\n\nWant help turning your page into an enquiry machine? Book a free consultation (link in the reply).",
+    "headline": "Hiding your price loses enquiries",
+    "poster": "posters/20261208-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-08T08:39:05.061162+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "meta ads setup for small business",
+    "linkedin_urn": "urn:li:share:7535903252555595776",
+    "linkedin_angle": "li_service",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Meta ads setup for small business: most ads fail before anyone sees them.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
