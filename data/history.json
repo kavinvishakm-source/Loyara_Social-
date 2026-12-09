@@ -491,5 +491,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Meta ads setup for small business: most ads fail before anyone sees them.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261209-morning",
+    "slot": "morning",
+    "pillar": "meta_ads",
+    "text": "Your Meta ad sends people to your homepage.\n\nBut they clicked because of one offer. Now they're hunting through menus, a team page and 6 buttons.\n\nAn ad should land on one page with one job: the thing the ad promised, and one way to enquire.\n\nWant us to look at where your ads land? DM us \"ADS\".",
+    "headline": "Where does your ad send people?",
+    "poster": "posters/20261209-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-09T08:39:21.163867+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "mobile friendly website",
+    "linkedin_urn": "urn:li:ugcPost:7536265709627191296",
+    "linkedin_angle": "li_lesson",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Is your mobile friendly website actually friendly on a phone?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
