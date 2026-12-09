@@ -1,0 +1,97 @@
+{
+  "key": "20261209-morning",
+  "slot": "morning",
+  "pillar": "meta_ads",
+  "blog": null,
+  "linkedin_due": true,
+  "linkedin_angle": {
+    "id": "li_lesson",
+    "label": "Website / Meta Ads lesson",
+    "poster": "compare",
+    "link": "contact",
+    "brief": "Explain one concept about websites or Meta Ads that business owners get wrong (e.g. boost vs real campaigns, what a landing page needs above the fold, why a site loses mobile visitors). Write for business owners anywhere in the world. Teach clearly, with a simple example. No pitch.",
+    "type": "education"
+  },
+  "linkedin_blog": null,
+  "post": {
+    "threads_text": "Your Meta ad sends people to your homepage.\n\nBut they clicked because of one offer. Now they're hunting through menus, a team page and 6 buttons.\n\nAn ad should land on one page with one job: the thing the ad promised, and one way to enquire.\n\nWant us to look at where your ads land? DM us \"ADS\".",
+    "threads_reply": "Or book a free consultation here:",
+    "topic_tag": "Meta Ads",
+    "poster": {
+      "layout": "compare",
+      "eyebrow": "Meta Ads",
+      "headline": "Where does your ad send people?",
+      "subline": "",
+      "visual": "",
+      "items": [],
+      "icons": [],
+      "left_label": "Homepage",
+      "left_text": "Menus, buttons, no clear next step",
+      "right_label": "One page",
+      "right_text": "One offer, one enquiry button",
+      "price": "",
+      "cta": "Book a free consultation"
+    },
+    "linkedin_text": "Is your mobile friendly website actually friendly on a phone?\n\nMost visitors will open your site on a phone, and most owners only ever check it on a laptop. That's where the enquiries quietly leak out.\n\nHere's the simple reason. On a laptop, a visitor can scan a lot. On a phone, they see one small slice at a time, they use a thumb, and they decide in a few seconds.\n\nSo I think a mobile friendly website needs 5 things:\n\n1. Text you can read without zooming\n2. Buttons big enough for a thumb\n3. A page that opens fast, because big images slow it down\n4. A short form (name and phone, not 9 fields)\n5. One clear action visible without hunting\n\nA simple example: a dentist in Dubai has a lovely homepage. On a phone, the \"Book appointment\" button sits at the very bottom, under three long paragraphs. People scroll a little, get bored, leave. Nothing is wrong with the dentist. The page just never helped them.\n\nThe quick test: open your site on your own phone, and try to enquire using only your thumb. If it takes more than a few seconds, you've found the leak.\n\nSwipe through the 5 checks 👇\n\nWhich one does your site fail: 1, 2, 3, 4 or 5?\n\n#WebDesign #SmallBusiness #DigitalMarketing",
+    "linkedin_comment": "Not sure how your site looks on a phone? Book a free consultation and we'll go through it together:",
+    "linkedin_keyword": "mobile friendly website",
+    "linkedin_poster": {
+      "layout": "compare",
+      "eyebrow": "Websites",
+      "headline": "Mobile friendly website: 5 checks",
+      "subline": "",
+      "visual": "",
+      "items": [],
+      "icons": [],
+      "left_label": "On a laptop",
+      "left_text": "Looks fine, so you think it works",
+      "right_label": "On a phone",
+      "right_text": "Where most visitors really are",
+      "price": "",
+      "cta": "Swipe the 5 checks"
+    },
+    "linkedin_carousel": {
+      "title": "Mobile Friendly Website: 5 Checks",
+      "slides": [
+        {
+          "heading": "Readable without zooming",
+          "body": "If visitors pinch and zoom to read, many will just leave. Use big, clear text.",
+          "icon": "eye",
+          "visual": "phone"
+        },
+        {
+          "heading": "Buttons made for thumbs",
+          "body": "Tiny links are hard to tap. Make buttons large, with space around them.",
+          "icon": "target",
+          "visual": ""
+        },
+        {
+          "heading": "Opens fast",
+          "body": "Heavy images slow a page down. Slow pages lose people before they see anything.",
+          "icon": "bolt",
+          "visual": "chart"
+        },
+        {
+          "heading": "A short form",
+          "body": "Name and phone is enough. Nobody enjoys filling 9 fields on a phone screen.",
+          "icon": "chat",
+          "visual": "chat"
+        },
+        {
+          "heading": "One clear action",
+          "body": "Show the enquire or book button without scrolling. Don't make visitors hunt for it.",
+          "icon": "website",
+          "visual": "website"
+        }
+      ],
+      "closing_heading": "Test it with your own thumb",
+      "closing_body": "Open your site on your phone and try to enquire. Want this checked for your business? Let's talk."
+    }
+  },
+  "poster": "posters/20261209-morning.png",
+  "threads_link": "https://loyaraagency.com/contact/?utm_source=threads&utm_medium=social&utm_campaign=meta_ads&utm_content=20261209-morning",
+  "linkedin_poster": "posters/20261209-morning-linkedin.png",
+  "linkedin_pdf": "posters/20261209-morning-linkedin.pdf",
+  "linkedin_link": "https://loyaraagency.com/contact/?utm_source=linkedin&utm_medium=social&utm_campaign=li_lesson&utm_content=20261209-morning",
+  "created_at": "2026-12-09T08:38:33.150115+05:30"
+}
