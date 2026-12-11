@@ -529,5 +529,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Hiring a digital marketing agency in Chennai? Here's exactly what happens after you book a free consultation.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261211-morning",
+    "slot": "morning",
+    "pillar": "local",
+    "text": "Your cafe in Anna Nagar has 2,000 followers. How many live within 5 km?\n\nFollowers from anywhere won't walk in on a Saturday.\n\nSo show the street, the area, the opening hours and the dish in your posts. People nearby should think, \"that's close, let's go.\"\n\nWant a plan built around your locality? Book a free consultation (link in the reply).",
+    "headline": "Followers far away won't walk in",
+    "poster": "posters/20261211-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-11T08:40:29.303253+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "ai tools for marketing",
+    "linkedin_urn": "urn:li:ugcPost:7536990770629689345",
+    "linkedin_angle": "li_ai",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Which part of your marketing could AI do in 10 minutes? And which part still needs you?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
