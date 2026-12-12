@@ -548,5 +548,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Which part of your marketing could AI do in 10 minutes? And which part still needs you?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261212-morning",
+    "slot": "morning",
+    "pillar": "pain_point",
+    "text": "Reels shot on random days stop by month two.\n\nBecause shooting a reel means finding time, a location, someone to film. When the shop gets busy, that's the first thing that drops.\n\nA cafe in Anna Nagar doesn't need more ideas. It needs a shoot day booked in advance, so reels are ready before the week starts.\n\nWant that handled for you? Book a free consultation (link in the reply).",
+    "headline": "Random shoot days. Empty feed.",
+    "poster": "posters/20261212-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-12T08:39:04.066024+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "content creation for small business",
+    "linkedin_urn": "urn:li:share:7537352799928426496",
+    "linkedin_angle": "li_problem",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Content creation for small business: the problem isn't ideas, it's time.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
