@@ -567,5 +567,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Content creation for small business: the problem isn't ideas, it's time.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261213-morning",
+    "slot": "morning",
+    "pillar": "website",
+    "text": "Your button says \"Submit\". Nobody knows what happens next.\n\n\"Get a free quote\" or \"Book a free consultation\" tells a visitor exactly what they get. Because someone on a phone won't guess. They just leave.\n\nOne clear button, with words that say what happens next.\n\nWant us to look at your site? Book a free consultation (link in the reply).",
+    "headline": "Name the button. Say what happens next.",
+    "poster": "posters/20261213-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-13T08:39:27.583954+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "competitive insights on instagram",
+    "linkedin_urn": "urn:li:ugcPost:7537715289036316673",
+    "linkedin_angle": "li_blog",
+    "linkedin_type": "education",
+    "linkedin_blog_url": "https://loyaraagency.com/blog/instagram-competitive-insights-small-shops/",
+    "linkedin_hook": "Competitive insights on Instagram sounds great. But most small shops won't even see it yet.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
