@@ -586,5 +586,24 @@
     "linkedin_blog_url": "https://loyaraagency.com/blog/instagram-competitive-insights-small-shops/",
     "linkedin_hook": "Competitive insights on Instagram sounds great. But most small shops won't even see it yet.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261214-morning",
+    "slot": "morning",
+    "pillar": "mistakes",
+    "text": "Every post looks different. So nobody remembers you.\n\nA boutique in T. Nagar changes fonts every week. A cafe in Anna Nagar changes colours with every offer.\n\nEach post looks fine alone. Together, the page looks like five different shops.\n\nPeople remember what they see again and again. If they can't recognise you, they scroll past.\n\nWant a feed that looks like one brand? DM us \"BRAND\".",
+    "headline": "Why customers forget your page",
+    "poster": "posters/20261214-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-14T08:39:05.025805+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "digital marketing package in Chennai",
+    "linkedin_urn": "urn:li:share:7538077579816353792",
+    "linkedin_angle": "li_service",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Digital marketing package in Chennai: what does Rs 19,999 a month actually get you?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
