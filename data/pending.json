@@ -1,0 +1,107 @@
+{
+  "key": "20261215-morning",
+  "slot": "morning",
+  "pillar": "meta_ads",
+  "blog": null,
+  "linkedin_due": true,
+  "linkedin_angle": {
+    "id": "li_tip",
+    "label": "Practical tip",
+    "poster": "steps",
+    "link": "contact",
+    "brief": "Teach one practical, specific thing a business owner can do this week to get more from social media or reels (e.g. a hook formula, what to film on a shoot day, how to plan a month of posts). Give the steps. No sales pitch: at most one soft line at the end that Loyara does this for clients.",
+    "type": "education"
+  },
+  "linkedin_blog": null,
+  "post": {
+    "threads_text": "Cheap clicks don't pay your rent. Enquiries do.\n\nA dentist in Dubai can get 500 clicks and zero calls. The report looks great. The clinic phone stays quiet.\n\nSo set the ad goal to enquiries, and count messages and calls, not clicks.\n\nWant us to look at your ads? Book a free consultation (link in the reply).",
+    "threads_reply": "Book a free consultation:",
+    "topic_tag": "Meta Ads",
+    "poster": {
+      "layout": "compare",
+      "eyebrow": "Meta Ads",
+      "headline": "Clicks vs enquiries",
+      "subline": "",
+      "visual": "",
+      "items": [],
+      "icons": [],
+      "left_label": "Counting clicks",
+      "left_text": "500 clicks, zero calls",
+      "right_label": "Counting enquiries",
+      "right_text": "Messages and calls tracked",
+      "price": "",
+      "cta": "Book a free consultation"
+    },
+    "linkedin_text": "Social media content plan for small business: start with customer questions, not ideas.\n\nMost owners sit down and ask \"what should I post?\" and then stare at a blank page. That's the wrong question.\n\nHere's what I think works better. Ask what your customers keep asking you. Because if people ask it at the counter, thousands of others are wondering the same thing.\n\nA simple way to plan a month of posts this week:\n\n1. Write down 8 questions customers ask you (price, timing, how it works, where you are)\n2. Turn each question into one short reel or post, with the answer in the first line\n3. Group them by place and setup, so you film several in one go\n4. Put them on a calendar, so posting doesn't depend on when you have time\n\nExample: a clinic in Velachery gets asked \"is the treatment painful?\" That's a reel. The doctor answers it in 20 seconds. Done.\n\nSo your content plan is really just your customers' questions, in order. That's where good content comes from.\n\nSwipe through the 4 steps 👇\n\nThis is the kind of thing we do for clients at Loyara.\n\nWhich one is hardest for you: 1, 2, 3 or 4?\n\n#SocialMediaMarketing #SmallBusiness #ChennaiBusiness",
+    "linkedin_comment": "Want help planning your content? Book a free consultation:",
+    "linkedin_keyword": "social media content plan for small business",
+    "linkedin_poster": {
+      "layout": "steps",
+      "eyebrow": "Content plan",
+      "headline": "Plan a month in 4 steps",
+      "subline": "",
+      "visual": "",
+      "items": [
+        "List customer questions",
+        "Turn each into a reel",
+        "Group by setup",
+        "Fill the calendar"
+      ],
+      "icons": [
+        "chat",
+        "reel",
+        "camera",
+        "calendar"
+      ],
+      "left_label": "",
+      "left_text": "",
+      "right_label": "",
+      "right_text": "",
+      "price": "",
+      "cta": "Swipe the steps"
+    },
+    "linkedin_carousel": {
+      "title": "Social Media Content Plan for Small Business: 4 Steps",
+      "slides": [
+        {
+          "heading": "Don't ask what to post",
+          "body": "Ask what your customers keep asking you. Their questions are your content.",
+          "icon": "bulb",
+          "visual": ""
+        },
+        {
+          "heading": "List 8 questions",
+          "body": "Price, timing, how it works, where you are.",
+          "icon": "chat",
+          "visual": "chat"
+        },
+        {
+          "heading": "One question, one reel",
+          "body": "Answer in the first line. One idea per reel.",
+          "icon": "reel",
+          "visual": "phone"
+        },
+        {
+          "heading": "Group by setup",
+          "body": "Put questions that need the same place or props together, so you film many in one go.",
+          "icon": "camera",
+          "visual": ""
+        },
+        {
+          "heading": "Fill the calendar",
+          "body": "Pick a date for each post, so it always goes out.",
+          "icon": "calendar",
+          "visual": "calendar"
+        }
+      ],
+      "closing_heading": "Your plan is your customers' questions",
+      "closing_body": "Want this done for your business? Let's talk."
+    }
+  },
+  "poster": "posters/20261215-morning.png",
+  "threads_link": "https://loyaraagency.com/contact/?utm_source=threads&utm_medium=social&utm_campaign=meta_ads&utm_content=20261215-morning",
+  "linkedin_poster": "posters/20261215-morning-linkedin.png",
+  "linkedin_pdf": "posters/20261215-morning-linkedin.pdf",
+  "linkedin_link": "https://loyaraagency.com/contact/?utm_source=linkedin&utm_medium=social&utm_campaign=li_tip&utm_content=20261215-morning",
+  "created_at": "2026-12-15T08:38:27.098259+05:30"
+}
