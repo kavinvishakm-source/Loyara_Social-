@@ -605,5 +605,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Digital marketing package in Chennai: what does Rs 19,999 a month actually get you?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261215-morning",
+    "slot": "morning",
+    "pillar": "meta_ads",
+    "text": "Cheap clicks don't pay your rent. Enquiries do.\n\nA dentist in Dubai can get 500 clicks and zero calls. The report looks great. The clinic phone stays quiet.\n\nSo set the ad goal to enquiries, and count messages and calls, not clicks.\n\nWant us to look at your ads? Book a free consultation (link in the reply).",
+    "headline": "Clicks vs enquiries",
+    "poster": "posters/20261215-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-15T08:39:25.843911+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "social media content plan for small business",
+    "linkedin_urn": "urn:li:ugcPost:7538440057456717824",
+    "linkedin_angle": "li_tip",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Social media content plan for small business: start with customer questions, not ideas.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
