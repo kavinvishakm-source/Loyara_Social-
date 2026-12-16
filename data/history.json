@@ -624,5 +624,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Social media content plan for small business: start with customer questions, not ideas.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261216-morning",
+    "slot": "morning",
+    "pillar": "myth",
+    "text": "Myth: you have to be on camera for every reel.\n\nYou don't. Most owners are busy running the shop, and that's fine.\n\nWe script the reels, come to your business on a content day, shoot, edit and post them.\n\nYou just show up and run your place like normal.\n\nWant to see how it works for your business? Book a free consultation (link in the reply).",
+    "headline": "Reels without being on camera",
+    "poster": "posters/20261216-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-16T08:39:12.905994+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "how a digital marketing agency works",
+    "linkedin_urn": "urn:li:share:7538802389512769536",
+    "linkedin_angle": "li_process",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "How a digital marketing agency works: and what if you don't like it?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
