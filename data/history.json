@@ -643,5 +643,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "How a digital marketing agency works: and what if you don't like it?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261217-morning",
+    "slot": "morning",
+    "pillar": "local",
+    "text": "Your customer compares you with the shop next door.\n\nIn about 10 seconds. On their phone.\n\nThey look at your photos, your last post and whether it's clear how to reach you. Whoever feels easier to trust gets the visit.\n\nSo a cafe in Anna Nagar doesn't compete on coffee alone. It competes on who looks ready.\n\nWant us to look at your page the way a customer does? Book a free consultation (link in the reply).",
+    "headline": "10 seconds to win the customer",
+    "poster": "posters/20261217-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-17T08:39:32.858659+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "landing page for small business",
+    "linkedin_urn": "urn:li:ugcPost:7539164861428236288",
+    "linkedin_angle": "li_lesson",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Landing page for small business: what must be visible before anyone scrolls?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
