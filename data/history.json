@@ -662,5 +662,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Landing page for small business: what must be visible before anyone scrolls?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261218-morning",
+    "slot": "morning",
+    "pillar": "pain_point",
+    "text": "Posting without a plan is expensive guessing.\n\nA boutique in T. Nagar posts whatever looks nice that day. A reel here, nothing for a week, then a sale poster.\n\nSo nothing builds up.\n\nA plan answers 3 things before you shoot: what are we selling this month, who needs to see it, what should they do next.\n\nWe build that calendar, you approve it, then we shoot.\n\nWant one for your business? DM us \"PLAN\".",
+    "headline": "No plan? You're guessing.",
+    "poster": "posters/20261218-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-18T08:39:14.590638+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "social media management in chennai",
+    "linkedin_urn": "urn:li:share:7539527171376263169",
+    "linkedin_angle": "li_problem",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Social media management in Chennai: your page looks busy, but your phone is quiet?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
