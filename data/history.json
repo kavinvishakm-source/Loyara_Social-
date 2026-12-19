@@ -681,5 +681,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Social media management in Chennai: your page looks busy, but your phone is quiet?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261219-morning",
+    "slot": "morning",
+    "pillar": "website",
+    "text": "Is your website a brochure or a salesperson?\n\nA brochure just sits there. A salesperson tells people what to do next.\n\nSo check your homepage. One clear button. One reason to click it. One thing that happens after.\n\nA dentist in Dubai and a boutique in Bangalore need the same thing: a visitor who knows the next step.\n\nWant us to look at yours? Book a free consultation (link in the reply).",
+    "headline": "Does your homepage tell visitors what to do?",
+    "poster": "posters/20261219-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-19T08:39:28.771738+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "ai for small business marketing",
+    "linkedin_urn": "urn:li:ugcPost:7539889618956042240",
+    "linkedin_angle": "li_ai",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "AI for small business marketing: use it for the first draft, never for the final word.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
