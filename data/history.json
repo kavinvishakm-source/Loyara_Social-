@@ -700,5 +700,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "AI for small business marketing: use it for the first draft, never for the final word.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261220-morning",
+    "slot": "morning",
+    "pillar": "mistakes",
+    "text": "Everyone says \"best quality, best price\". Nobody believes it.\n\nA salon in Anna Nagar, a dentist in Dubai: your customer has read that line 50 times today.\n\nSay one specific thing instead. \"Bridal trial included.\" \"Appointments within 24 hours.\"\n\nSpecific is easier to remember. And easier to trust.\n\nWant help finding yours? Book a free consultation (link in the reply).",
+    "headline": "Say something only you can say",
+    "poster": "posters/20261220-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-20T08:39:08.797030+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "social media package for small business",
+    "linkedin_urn": "urn:li:share:7540251923518533633",
+    "linkedin_angle": "li_service",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Looking for a social media package for small business in Chennai? Here's exactly what ₹15,999 a month covers.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
