@@ -738,5 +738,24 @@
     "linkedin_blog_url": "https://loyaraagency.com/blog/business-profile-chat-whatsapp-messenger/",
     "linkedin_hook": "Business profile chat: is the button on your Google profile yet?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261222-morning",
+    "slot": "morning",
+    "pillar": "myth",
+    "text": "Myth: more hashtags will bring you more customers.\n\nHashtags help people find a post. That's all.\n\nBut if the post doesn't say what you sell, where you are and what to do next, a stranger in Chennai just scrolls on.\n\nFix the next step first. Then worry about tags.\n\nWant us to look at your page? Book a free consultation (link in the reply).",
+    "headline": "Hashtags don't bring customers",
+    "poster": "posters/20261222-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-22T08:39:13.467707+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "hiring a marketing agency",
+    "linkedin_urn": "urn:li:share:7540976718874890240",
+    "linkedin_angle": "li_process",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Scared of hiring a marketing agency and losing control? That's a fair worry.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
