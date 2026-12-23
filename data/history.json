@@ -757,5 +757,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Scared of hiring a marketing agency and losing control? That's a fair worry.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261223-morning",
+    "slot": "morning",
+    "pillar": "local",
+    "text": "Chennai customers pick the shop that looks busy online.\n\nA salon in Anna Nagar and one in Adyar can both be great. The one with fresh reels this week gets the call.\n\nBecause people decide in seconds, before they ever walk in.\n\nWant your page to look alive every week? DM us \"PLAN\" and book a free consultation.",
+    "headline": "Look busy online. Get the call.",
+    "poster": "posters/20261223-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-23T08:39:15.718986+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "instagram reel hooks for business",
+    "linkedin_urn": "urn:li:ugcPost:7541339116303552513",
+    "linkedin_angle": "li_tip",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Instagram reel hooks for business: you have about 3 seconds before someone swipes.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
