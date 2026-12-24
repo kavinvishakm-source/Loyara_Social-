@@ -776,5 +776,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Instagram reel hooks for business: you have about 3 seconds before someone swipes.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261224-morning",
+    "slot": "morning",
+    "pillar": "pain_point",
+    "text": "Your bestseller isn't on your Instagram.\n\nA cafe in Anna Nagar posts festival wishes and offers. But the one dish people actually travel for? Barely shown.\n\nSo a new customer never sees the real reason to visit.\n\nPlan the month around what sells, not what's easy to post. Want help with that? Book a free consultation (link in the reply).",
+    "headline": "Where's your bestseller?",
+    "poster": "posters/20261224-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-24T08:39:14.175993+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "social media management for small business",
+    "linkedin_urn": "urn:li:share:7541701496409743360",
+    "linkedin_angle": "li_problem",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Social media management for small business: why does your page go quiet every few weeks?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
