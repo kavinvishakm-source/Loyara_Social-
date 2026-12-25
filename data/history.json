@@ -795,5 +795,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Social media management for small business: why does your page go quiet every few weeks?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261225-morning",
+    "slot": "morning",
+    "pillar": "website",
+    "text": "Can a customer call you from your website in one tap?\n\nOn a phone, most people won't copy a number. They'll just leave.\n\nA website that converts makes the next step easy:\n\n- Tappable call button\n- WhatsApp button\n- Short form, 3 fields\n\nOne tap, one enquiry. That's the whole idea.\n\nWant us to check your site? Book a free consultation (link in the reply).",
+    "headline": "One tap to enquire",
+    "poster": "posters/20261225-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-25T08:39:36.234171+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "boost vs meta ads",
+    "linkedin_urn": "urn:li:ugcPost:7542063978123026432",
+    "linkedin_angle": "li_lesson",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Boost vs Meta Ads campaign: do you know the difference?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
