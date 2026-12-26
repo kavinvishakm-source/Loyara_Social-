@@ -814,5 +814,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Boost vs Meta Ads campaign: do you know the difference?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261226-morning",
+    "slot": "morning",
+    "pillar": "mistakes",
+    "text": "Your reel starts with your logo. People scroll.\n\nFour small reel mistakes that quietly cost a cafe in Anna Nagar enquiries:\n\n1. Logo or intro before the point\n2. No words on screen, and most people watch on mute\n3. Nothing in the first 3 seconds that makes them stay\n4. No next step at the end\n\nFix these before you post more.\n\nWant us to look at your reels? Book a free consultation (link in the reply).",
+    "headline": "4 reel mistakes costing you leads",
+    "poster": "posters/20261226-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-26T08:39:23.825574+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "monthly marketing package",
+    "linkedin_urn": "urn:li:share:7542426312699957248",
+    "linkedin_angle": "li_service",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Monthly marketing package in Chennai: what does ₹29,999 a month get you?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
