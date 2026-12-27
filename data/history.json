@@ -833,5 +833,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Monthly marketing package in Chennai: what does ₹29,999 a month get you?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261227-morning",
+    "slot": "morning",
+    "pillar": "meta_ads",
+    "text": "Five Meta ads on a small budget? Run one.\n\nSplit a small budget across five ads and each one gets too little to show what works.\n\nStart with one offer, one audience, one button. See who messages and what they ask. Then add the next ad.\n\nA dentist in Dubai doesn't need five ads. One that brings enquiries is enough.\n\nWant us to look at your ads? Book a free consultation (link in the reply).",
+    "headline": "One focused ad beats five",
+    "poster": "posters/20261227-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-27T08:39:44.316183+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "ai tools for marketing",
+    "linkedin_urn": "urn:li:ugcPost:7542788787014328320",
+    "linkedin_angle": "li_ai",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "AI tools for marketing: where do you even start? Here are 4 jobs AI does well for a small business, and where it needs a human.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
