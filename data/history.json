@@ -852,5 +852,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "AI tools for marketing: where do you even start? Here are 4 jobs AI does well for a small business, and where it needs a human.",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261228-morning",
+    "slot": "morning",
+    "pillar": "myth",
+    "text": "Myth: a bigger ad budget will get you more enquiries.\n\nActually, a bigger budget just shows a weak offer to more people.\n\nA Chennai salon with one clear offer and a simple page to message will beat a louder ad with no plan.\n\nFix the offer first. Then spend.\n\nWant us to look at yours? Book a free consultation (link in the reply).",
+    "headline": "More budget, more enquiries?",
+    "poster": "posters/20261228-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-28T08:39:13.732682+05:30",
+    "metrics": {},
+    "linkedin_format": "image",
+    "linkedin_keyword": "digital marketing agency",
+    "linkedin_urn": "urn:li:share:7543151046102282240",
+    "linkedin_angle": "li_process",
+    "linkedin_type": "sales",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Afraid a digital marketing agency will take your money and disappear?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
