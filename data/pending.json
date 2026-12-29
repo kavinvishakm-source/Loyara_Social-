@@ -1,0 +1,108 @@
+{
+  "key": "20261229-morning",
+  "slot": "morning",
+  "pillar": "local",
+  "blog": null,
+  "linkedin_due": true,
+  "linkedin_angle": {
+    "id": "li_blog",
+    "label": "Lesson from our latest blog article",
+    "poster": "list",
+    "link": "blog",
+    "brief": "Teach the 3 most useful takeaways from the blog article below, in your own words, using only what the article says. End by inviting readers to read the full article (link in the first comment).",
+    "type": "education"
+  },
+  "linkedin_blog": {
+    "title": "Instagram Music Missing on Your Business Account? What a Shop Can Use",
+    "url": "https://loyaraagency.com/blog/instagram-music-business-account-shops/"
+  },
+  "post": {
+    "threads_text": "A T. Nagar boutique can lose a customer before they arrive.\n\nPeople check Instagram before they walk in. If the page is quiet or unclear, they just go to the shop next door.\n\nSo it's not only about the saree on the shelf. It's about what the page says about the shop.\n\nWant your page to work as hard as your shop? DM us \"SHOP\".",
+    "threads_reply": "Or book a free consultation here:",
+    "topic_tag": "Chennai",
+    "poster": {
+      "layout": "hook",
+      "eyebrow": "Chennai shops",
+      "headline": "They check Instagram before they visit",
+      "subline": "",
+      "visual": "phone",
+      "items": [],
+      "icons": [],
+      "left_label": "",
+      "left_text": "",
+      "right_label": "",
+      "right_text": "",
+      "price": "",
+      "cta": "Book a free consultation"
+    },
+    "linkedin_text": "Instagram music for business accounts: why is it missing for your shop?\n\nIt's usually missing on purpose, and the fix is simpler than the tricks people share.\n\nI read our latest blog article again and these are the 3 takeaways I'd want any shop owner to know:\n\n1. Meta's music library is built for personal use. A shop promoting itself is not personal use, so some business accounts don't get it.\n2. Safe options are Meta's free Sound Collection, your own original audio, or a track from a paid library whose licence covers business use.\n3. Posting a trending song from a personal account for your shop is the risky move. The reel can be muted or blocked.\n\nActually, you don't need a famous song to get views. A clear first three seconds and your own voice often do more for a local shop.\n\nSwipe through the carousel for the full picture 👇\n\nThis is the kind of thing we help clients think through at Loyara. The full article is in the first comment.\n\nWhich one will you try first: Sound Collection, original audio or a licensed track?\n\n#SocialMediaMarketing #SmallBusiness #ChennaiBusiness",
+    "linkedin_comment": "Read the full article on Instagram music for shops here:",
+    "linkedin_keyword": "instagram music for business",
+    "linkedin_poster": {
+      "layout": "list",
+      "eyebrow": "New on the blog",
+      "headline": "Instagram music for business: 3 safe options",
+      "subline": "",
+      "visual": "",
+      "items": [
+        "Sound Collection",
+        "Your own audio",
+        "Licensed track"
+      ],
+      "icons": [
+        "reel",
+        "phone",
+        "check"
+      ],
+      "left_label": "",
+      "left_text": "",
+      "right_label": "",
+      "right_text": "",
+      "price": "",
+      "cta": "Swipe the 3 options"
+    },
+    "linkedin_carousel": {
+      "title": "Instagram Music for Business: 3 Safe Options for a Shop",
+      "slides": [
+        {
+          "heading": "Why is Instagram music missing?",
+          "body": "Meta's music deals cover personal use. A shop promoting itself sits outside that.",
+          "icon": "search",
+          "visual": "search"
+        },
+        {
+          "heading": "Option 1: Meta's Sound Collection",
+          "body": "Free, cleared for business use inside Meta's apps. The tracks are rarely trending, but they won't get your reel muted.",
+          "icon": "check",
+          "visual": ""
+        },
+        {
+          "heading": "Option 2: Your own audio",
+          "body": "Your voice, the shop's sounds, customers saying thanks. It feels real, not like an ad.",
+          "icon": "reel",
+          "visual": "reel"
+        },
+        {
+          "heading": "Option 3: A paid licensed track",
+          "body": "Check the licence covers paid promotion and is in the business's name. Keep the receipt in a folder.",
+          "icon": "plan",
+          "visual": ""
+        },
+        {
+          "heading": "Risky: a personal account song",
+          "body": "A personally licensed song on a shop post breaks Meta's agreements. It can be muted or blocked.",
+          "icon": "cross",
+          "visual": ""
+        }
+      ],
+      "closing_heading": "Skip the famous song. Win the first 3 seconds.",
+      "closing_body": "Want help with reels for your shop? Let's talk."
+    }
+  },
+  "poster": "posters/20261229-morning.png",
+  "threads_link": "https://loyaraagency.com/contact/?utm_source=threads&utm_medium=social&utm_campaign=local&utm_content=20261229-morning",
+  "linkedin_poster": "posters/20261229-morning-linkedin.png",
+  "linkedin_pdf": "posters/20261229-morning-linkedin.pdf",
+  "linkedin_link": "https://loyaraagency.com/blog/instagram-music-business-account-shops/?utm_source=linkedin&utm_medium=social&utm_campaign=li_blog&utm_content=20261229-morning",
+  "created_at": "2026-12-29T08:38:37.462589+05:30"
+}
