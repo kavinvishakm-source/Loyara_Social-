@@ -871,5 +871,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Afraid a digital marketing agency will take your money and disappear?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20261229-morning",
+    "slot": "morning",
+    "pillar": "local",
+    "text": "A T. Nagar boutique can lose a customer before they arrive.\n\nPeople check Instagram before they walk in. If the page is quiet or unclear, they just go to the shop next door.\n\nSo it's not only about the saree on the shelf. It's about what the page says about the shop.\n\nWant your page to work as hard as your shop? DM us \"SHOP\".",
+    "headline": "They check Instagram before they visit",
+    "poster": "posters/20261229-morning.png",
+    "blog_url": null,
+    "posted_at": "2026-12-29T08:39:53.185049+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "instagram music for business",
+    "linkedin_urn": "urn:li:ugcPost:7543513600137814016",
+    "linkedin_angle": "li_blog",
+    "linkedin_type": "education",
+    "linkedin_blog_url": "https://loyaraagency.com/blog/instagram-music-business-account-shops/",
+    "linkedin_hook": "Instagram music for business accounts: why is it missing for your shop?",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
