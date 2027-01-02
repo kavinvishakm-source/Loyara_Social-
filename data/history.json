@@ -909,5 +909,24 @@
     "linkedin_blog_url": null,
     "linkedin_hook": "Meta Ads for small business: why do you get likes but no enquiries?",
     "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
+  },
+  {
+    "key": "20270102-morning",
+    "slot": "morning",
+    "pillar": "website",
+    "text": "Your website has a great About page. Nobody lands there first.\n\nVisitors decide fast, so they look for one thing: what do I do next?\n\nA dentist in Dubai, a D2C brand in Bangalore, same story. One clear button at the top beats five pretty sections.\n\nWant us to look at your site? Book a free consultation (link in the reply).",
+    "headline": "A website that gets enquiries",
+    "poster": "posters/20270102-morning.png",
+    "blog_url": null,
+    "posted_at": "2027-01-02T08:38:32.697770+05:30",
+    "metrics": {},
+    "linkedin_format": "carousel",
+    "linkedin_keyword": "social media content calendar",
+    "linkedin_urn": "urn:li:ugcPost:7544962814369542144",
+    "linkedin_angle": "li_tip",
+    "linkedin_type": "education",
+    "linkedin_blog_url": null,
+    "linkedin_hook": "Social media content calendar for a small business: you can plan a whole month in one hour.",
+    "linkedin_comment_error": "comment failed (403): {\"status\":403,\"serviceErrorCode\":100,\"code\":\"ACCESS_DENIED\",\"message\":\"Not enough permissions to access: partnerApiSocialActions.CREATE.20261001\"}"
   }
 ]
